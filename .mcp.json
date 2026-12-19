@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "park-visit-almanac": {
+      "type": "http",
+      "url": "https://tools.softwarebymiles.com/parks/mcp"
+    }
+  }
+}

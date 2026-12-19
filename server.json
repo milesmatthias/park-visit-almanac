@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.softwarebymiles.tools/park-visit-almanac",
+  "title": "Park Visit Almanac",
+  "description": "Compare quieter park months and look up U.S. National Park Service visits and stays, 1979–2025.",
+  "version": "0.2.0",
+  "websiteUrl": "https://tools.softwarebymiles.com/parks/",
+  "repository": {
+    "url": "https://github.com/milesmatthias/park-visit-almanac",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://tools.softwarebymiles.com/parks/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tools.softwarebymiles.com/parks/mcp"
+    }
+  ]
+}

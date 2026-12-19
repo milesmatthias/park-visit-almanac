@@ -1,0 +1,44 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "park-visit-almanac",
+  "version": "0.2.0",
+  "description": "Explore 47 years of monthly National Park Service records. Compare seasons, look up annual totals and see overnight stays from the 2025 data release.",
+  "author": {
+    "name": "Software by Miles",
+    "url": "https://tools.softwarebymiles.com/"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Park Visit Almanac",
+        "shortDescription": "Compare visits and overnight stays at U.S. parks.",
+        "longDescription": "Explore 47 years of monthly National Park Service records. Compare seasons, look up annual totals and see overnight stays from the 2025 data release.",
+        "developerName": "Software by Miles",
+        "category": "Travel",
+        "capabilities": [
+          "Read"
+        ],
+        "brandColor": "#174E41",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png",
+        "defaultPrompt": [
+          "Which month from June to September was quietest at Yellowstone, 2021–2025?",
+          "Rank Utah’s five national parks by 2025 recreation visits.",
+          "Compare backcountry overnight stays in Yosemite in 2019 and 2025."
+        ]
+      }
+    }
+  },
+  "homepage": "https://tools.softwarebymiles.com/parks/",
+  "repository": "https://github.com/milesmatthias/park-visit-almanac",
+  "keywords": [
+    "national-parks",
+    "national-park-service",
+    "outdoor-recreation",
+    "travel",
+    "open-data",
+    "csv",
+    "mcp",
+    "agent-skills"
+  ]
+}

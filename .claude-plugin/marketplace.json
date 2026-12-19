@@ -1,0 +1,13 @@
+{
+  "name": "milesmatthias-park-visit-almanac",
+  "owner": {
+    "name": "Software by Miles"
+  },
+  "plugins": [
+    {
+      "name": "park-visit-almanac",
+      "source": "./",
+      "description": "Compare quieter months at 406 U.S. park sites and explore National Park Service visits and overnight stays from 1979 to 2025. Free park data, CSV exports, JSON API and a read-only MCP server."
+    }
+  ]
+}

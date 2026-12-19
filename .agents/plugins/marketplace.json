@@ -1,0 +1,20 @@
+{
+  "name": "milesmatthias-park-visit-almanac",
+  "interface": {
+    "displayName": "Park Visit Almanac"
+  },
+  "plugins": [
+    {
+      "name": "park-visit-almanac",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Travel"
+    }
+  ]
+}

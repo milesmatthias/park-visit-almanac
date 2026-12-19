@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "park-visit-almanac": {
+      "type": "streamable-http",
+      "url": "https://tools.softwarebymiles.com/parks/mcp"
+    }
+  }
+}
